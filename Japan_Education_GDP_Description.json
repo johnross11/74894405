@@ -1,0 +1,21 @@
+{
+  "dataset_name": "Japan Education and GDP Dataset",
+  "description": "Primary education enrollment and GDP per capita for Japan from 2001-2020.",
+  "columns": [
+    {
+      "column_name": "Year",
+      "data_type": "Integer",
+      "meaning": "Calendar year"
+    },
+    {
+      "column_name": "Primary Enrollment",
+      "data_type": "Numeric",
+      "meaning": "Number of pupils enrolled in primary education in Japan"
+    },
+    {
+      "column_name": "GDP",
+      "data_type": "Numeric",
+      "meaning": "GDP per capita in current US dollars"
+    }
+  ]
+}
